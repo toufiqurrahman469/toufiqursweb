@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apps | Toufiqur's Web</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        *{margin:0;padding:0;box-sizing:border-box;}
+        body{
+            background:#000;
+            color:#0ff;
+            font-family:'Segoe UI',sans-serif;
+            overflow-x:hidden;
+        }
+        a{
+            color:#0ff;
+            text-decoration:none;
+        }
+        a:hover{
+            color:#ff0;
+        }
+        header{
+            text-align:center;
+            padding:5vh 2vw;
+        }
+        .hologram-title{
+            font-size:clamp(2rem,8vw,5rem);
+            font-weight:900;
+            background: linear-gradient(45deg,#ff00ff,#00ffff,#ffff00,#ff00ff);
+            background-size:400% 400%;
+            -webkit-background-clip:text;
+            background-clip:text;
+            color:transparent;
+            animation: hologram-color 8s ease infinite;
+        }
+        @keyframes hologram-color{
+            0%,100%{background-position:0% 50%;}
+            50%{background-position:100% 50%;}
+        }
+
+        nav{
+            text-align:center;
+            margin:4vh 0;
+        }
+        nav a{
+            display:inline-block;
+            padding:10px 25px;
+            margin:0 10px;
+            border:2px solid #0ff;
+            border-radius:10px;
+            transition:all 0.3s;
+        }
+        nav a:hover{
+            background:#0ff;
+            color:#000;
+        }
+
+        main{
+            max-width:1000px;
+            margin:0 auto;
+            padding:2vh 2vw;
+            line-height:1.8;
+        }
+
+        .section-title{
+            font-size:clamp(1.5rem,5vw,2.5rem);
+            margin-bottom:1vh;
+            color:#ff0;
+        }
+
+        .apps-grid{
+            display:grid;
+            grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+            gap:20px;
+            margin-top:2vh;
+        }
+
+        .app-card{
+            background: rgba(0,255,255,0.05);
+            border: 1px solid #0ff;
+            border-radius:15px;
+            padding:20px;
+            text-align:center;
+            transition: all 0.3s;
+            position: relative;
+        }
+
+        .app-card:hover{
+            background: rgba(255,0,255,0.1);
+            box-shadow: 0 0 20px #ff00ff, 0 0 40px #00ffff;
+            transform: translateY(-5px);
+        }
+
+        .app-icon{
+            font-size:3rem;
+            margin-bottom:15px;
+            color:#ff0;
+        }
+
+        .app-title{
+            font-size:1.2rem;
+            font-weight:bold;
+            margin-bottom:10px;
+        }
+
+        .app-description{
+            font-size:0.95rem;
+            color:#0ff;
+        }
+
+        footer{
+            text-align:center;
+            padding:3vh 2vw;
+            font-size:0.9rem;
+            border-top:1px solid #0ff;
+        }
+
+        .glow-background{
+            position:fixed;
+            top:0; left:0;
+            width:100%; height:100%;
+            background: radial-gradient(circle at center, rgba(0,255,255,0.1), transparent 70%);
+            filter: blur(40px);
+            z-index:-1;
+        }
+    </style>
+</head>
+<body>
+    <div class="glow-background"></div>
+    <header>
+        <div class="hologram-title">APPS</div>
+        <nav>
+            <a href="index.html">Main</a>
+            <a href="home.html">Home</a>
+            <a href="apps.html">Apps</a>
+            <a href="upcoming.html">Updates</a>
+            <a href="about.html">About</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2 class="section-title">Explore Our Apps</h2>
+        <div class="apps-grid">
+            <div class="app-card">
+                <div class="app-icon"><i class="fa-solid fa-rocket"></i></div>
+                <div class="app-title">Quantum Dashboard</div>
+                <div class="app-description">Interactive dashboard with futuristic controls and neon particle effects.</div>
+            </div>
+            <div class="app-card">
+                <div class="app-icon"><i class="fa-solid fa-flask"></i></div>
+                <div class="app-title">Plasma Stream</div>
+                <div class="app-description">Cyberpunk-themed app suite for productivity and entertainment tools.</div>
+            </div>
+            <div class="app-card">
+                <div class="app-icon"><i class="fa-solid fa-chart-line"></i></div>
+                <div class="app-title">Data Pulse</div>
+                <div class="app-description">Analytics and updates tracker for your system and projects in real-time.</div>
+            </div>
+            <div class="app-card">
+                <div class="app-icon"><i class="fa-solid fa-cogs"></i></div>
+                <div class="app-title">System Utilities</div>
+                <div class="app-description">Collection of futuristic utilities to enhance your cyber experience.</div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        &copy; 2026 Toufiqur's Web. All rights reserved.
+    </footer>
+</body>
+</html>

@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About & Contact | Toufiqur's Web</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        *{margin:0;padding:0;box-sizing:border-box;}
+        body{
+            background:#000;
+            color:#0ff;
+            font-family:'Segoe UI',sans-serif;
+            overflow-x:hidden;
+        }
+        a{
+            color:#0ff;
+            text-decoration:none;
+        }
+        a:hover{
+            color:#ff0;
+        }
+        header{
+            text-align:center;
+            padding:5vh 2vw;
+        }
+        .hologram-title{
+            font-size:clamp(2rem,8vw,5rem);
+            font-weight:900;
+            background: linear-gradient(45deg,#ff00ff,#00ffff,#ffff00,#ff00ff);
+            background-size:400% 400%;
+            -webkit-background-clip:text;
+            background-clip:text;
+            color:transparent;
+            animation: hologram-color 8s ease infinite;
+        }
+        @keyframes hologram-color{
+            0%,100%{background-position:0% 50%;}
+            50%{background-position:100% 50%;}
+        }
+
+        nav{
+            text-align:center;
+            margin:4vh 0;
+        }
+        nav a{
+            display:inline-block;
+            padding:10px 25px;
+            margin:0 10px;
+            border:2px solid #0ff;
+            border-radius:10px;
+            transition:all 0.3s;
+        }
+        nav a:hover{
+            background:#0ff;
+            color:#000;
+        }
+
+        main{
+            max-width:800px;
+            margin:0 auto;
+            padding:2vh 2vw;
+            line-height:1.8;
+        }
+
+        .section-title{
+            font-size:clamp(1.5rem,5vw,2.5rem);
+            margin-bottom:1vh;
+            color:#ff0;
+        }
+
+        .contact-info{
+            margin-bottom:3vh;
+        }
+
+        .contact-info p{
+            margin-bottom:10px;
+        }
+
+        form{
+            display:flex;
+            flex-direction:column;
+            gap:15px;
+            background: rgba(0,255,255,0.05);
+            padding:20px;
+            border:1px solid #0ff;
+            border-radius:15px;
+        }
+
+        input, textarea{
+            padding:10px;
+            border-radius:10px;
+            border:1px solid #0ff;
+            background: rgba(0,0,0,0.5);
+            color:#0ff;
+            font-size:1rem;
+            outline:none;
+        }
+
+        input:focus, textarea:focus{
+            border-color:#ff0;
+            box-shadow:0 0 10px #ff0;
+        }
+
+        button{
+            padding:12px;
+            border:none;
+            border-radius:10px;
+            background:#0ff;
+            color:#000;
+            font-weight:bold;
+            cursor:pointer;
+            transition: all 0.3s;
+        }
+
+        button:hover{
+            background:#ff0;
+            color:#000;
+            box-shadow:0 0 15px #ff0;
+        }
+
+        footer{
+            text-align:center;
+            padding:3vh 2vw;
+            font-size:0.9rem;
+            border-top:1px solid #0ff;
+            margin-top:3vh;
+        }
+
+        .glow-background{
+            position:fixed;
+            top:0; left:0;
+            width:100%; height:100%;
+            background: radial-gradient(circle at center, rgba(0,255,255,0.1), transparent 70%);
+            filter: blur(40px);
+            z-index:-1;
+        }
+    </style>
+</head>
+<body>
+    <div class="glow-background"></div>
+
+    <header>
+        <div class="hologram-title">ABOUT & CONTACT</div>
+        <nav>
+            <a href="index.html">Main</a>
+            <a href="home.html">Home</a>
+            <a href="apps.html">Apps</a>
+            <a href="upcoming.html">Updates</a>
+            <a href="about.html">About</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2 class="section-title">About This Site</h2>
+        <div class="contact-info">
+            <p><strong>Project:</strong> Toufiqur's Web</p>
+            <p><strong>Purpose:</strong> Showcase futuristic cyberpunk animations, apps, and updates.</p>
+            <p><strong>Email:</strong> <a href="mailto:contact@toufiqurweb.com">contact@toufiqurweb.com</a></p>
+        </div>
+
+        <h2 class="section-title">Contact Us</h2>
+        <form action="mailto:contact@toufiqurweb.com" method="post" enctype="text/plain">
+            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="email" name="email" placeholder="Your Email" required>
+            <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </main>
+
+    <footer>
+        &copy; 2026 Toufiqur's Web. All rights reserved.
+    </footer>
+</body>
+</html>
